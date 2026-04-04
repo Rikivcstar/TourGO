@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import { Menu, X, MapPin } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { usePathname } from "next/navigation";
+import Link from "next/link";
 
 export const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -22,7 +23,7 @@ export const Navbar = () => {
   const navLinks = [
     { name: "Home", href: "/" },
     { name: "Tentang Kami", href: "/#about" },
-    { name: "Paket Wisata", href: "/destinasi" },
+    { name: "Paket Wisata", href: "/paket-wisata" },
     { name: "Destinasi", href: "/destinasi" },
   ];
 
@@ -31,25 +32,25 @@ export const Navbar = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center">
           {/* Logo */}
-          <div className="flex items-center gap-2">
+          <Link href="/" className="flex items-center gap-2">
             <div className="p-1.5 bg-[#F6D000] rounded-full">
               <MapPin className="w-5 h-5 text-gray-900" />
             </div>
             <span className={`text-xl font-bold tracking-tight transition-colors ${isScrolled ? "text-gray-900" : "text-white"}`}>
               TravelGo
             </span>
-          </div>
+          </Link>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
             {navLinks.map((link) => (
-              <a
+              <Link
                 key={link.name}
                 href={link.href}
                 className={`font-medium transition-colors ${isScrolled ? "text-gray-600 hover:text-gray-900" : "text-white/90 hover:text-white"}`}
               >
                 {link.name}
-              </a>
+              </Link>
             ))}
           </div>
 
@@ -76,14 +77,14 @@ export const Navbar = () => {
           >
             <div className="px-4 pt-4 pb-12 space-y-4">
               {navLinks.map((link) => (
-                <a
+                <Link
                   key={link.name}
                   href={link.href}
                   className="block px-3 py-4 text-base font-medium text-gray-900 border-b border-gray-100"
                   onClick={() => setIsOpen(false)}
                 >
                   {link.name}
-                </a>
+                </Link>
               ))}
 
             </div>

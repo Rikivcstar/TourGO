@@ -10,12 +10,10 @@ export default function DestinasiPage() {
 
   return (
     <div className="min-h-screen bg-gray-50 dark:bg-gray-900 selection:bg-blue-main/30 pb-24">
-      {/* Background container for Navbar */}
       <div className="bg-[#2A9DBD] sticky top-0 z-50 shadow-md">
         <Navbar />
       </div>
 
-      {/* Hero Banner for Destinations */}
       <div className="relative w-full h-[40vh] min-h-[300px] overflow-hidden flex items-center justify-center">
         <div 
           className="absolute inset-0 bg-cover bg-center" 
@@ -45,7 +43,7 @@ export default function DestinasiPage() {
         
         <div className="mb-12 flex flex-col justify-center items-center text-center gap-4">
           <h2 className="text-3xl font-extrabold tracking-tight text-gray-900 dark:text-white">
-            Pilihan Wisata Eksklusif
+            Pilihan Destinasi Eksklusif
           </h2>
           <div className="h-1 w-20 bg-[#F6D000] rounded-full"></div>
         </div>
