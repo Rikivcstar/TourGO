@@ -53,7 +53,7 @@ export const Card = ({ destination, className = "" }: CardProps) => {
               {formattedPrice}
             </div>
             <Link 
-              href={`/checkout?location=${encodeURIComponent(destination.location)}&tab=Destinasi`}
+              href={`/checkout?destinasiId=${destination.id}`}
               className="bg-[#F6D000] hover:bg-[#E5C100] text-gray-900 px-4 py-2 flex items-center justify-center rounded-full font-bold text-sm shadow-sm transition-all hover:scale-105 active:scale-95 z-20"
             >
               Pesan

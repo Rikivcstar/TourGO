@@ -147,8 +147,8 @@ export const GatewayToAdventure = () => {
                       <button className="text-gray-400 hover:text-red-500 transition-colors bg-gray-100 dark:bg-gray-800 p-2 rounded-full">
                         <Heart className="w-5 h-5" />
                       </button>
-                      <a href={`/checkout?location=${encodeURIComponent(item.title)}&tab=Adventure`} className="bg-[#F6D000] hover:bg-[#E5C100] text-gray-900 font-bold px-4 py-2 rounded-full text-sm transition-transform hover:scale-105 active:scale-95 shadow-sm">
-                        Pesan
+                      <a href={`/paket-wisata/${item.id}`} className="bg-[#F6D000] hover:bg-[#E5C100] text-gray-900 font-bold px-4 py-2 rounded-full text-sm transition-transform hover:scale-105 active:scale-95 shadow-sm">
+                        Lihat Detail
                       </a>
                     </div>
                   </div>

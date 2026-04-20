@@ -1,0 +1,26 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model Booking {
+  id              String   @id @default(cuid())
+  packageId       String
+  packageName     String
+  customerName    String
+  customerPhone   String
+  guests          Int
+  checkInDate     String
+  checkOutDate    String?
+  totalPrice      Float
+  status          String   @default("PENDING") // PENDING, PAID, FAILED
+  xenditInvoiceId String?
+  xenditInvoiceUrl String?
+  notes           String?
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}

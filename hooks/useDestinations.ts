@@ -11,7 +11,7 @@ export type Destination = {
 };
 
 // Mock data simulating an API response
-const MOCK_DESTINATIONS: Destination[] = [
+export const MOCK_DESTINATIONS: Destination[] = [
   {
     id: "1",
     imageUrl: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=800", // Bali
