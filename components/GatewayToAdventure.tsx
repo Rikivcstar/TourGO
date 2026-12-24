@@ -103,11 +103,10 @@ export const GatewayToAdventure = () => {
   const displayedGateways = showAll ? getways : getways.slice(0, 6);
 
   return (
-    <section className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="relative mx-auto max-w-7xl px-4 pb-24 pt-20 sm:px-6 lg:px-8">
       <div className="flex flex-col md:flex-row justify-between md:items-end gap-6 mb-12">
-        <h2 className="text-4xl md:text-5xl font-extrabold tracking-tight text-gray-900 dark:text-white max-w-md leading-tight">
-          Gerbang Menuju <br /> Petualangan Anda
-        </h2>
+        <div><p className="mb-3 text-xs font-semibold uppercase tracking-[.18em] text-[#218da4]">Pilihan TravelGo</p>
+        <h2 className="max-w-md text-4xl leading-tight text-gray-900 md:text-5xl">Perjalanan yang <br /> jadi cerita</h2></div>
         <p className="text-gray-600 dark:text-gray-400 text-sm max-w-md">
           Temukan tempat terbaik pilihan kami dengan pengalaman yang paling berkesan. Siapkan diri Anda untuk menjelajahi keindahan di berbagai penjuru dunia.
         </p>
@@ -131,12 +130,12 @@ export const GatewayToAdventure = () => {
                 key={item.id}
                 className="group block"
               >
-                <div className="relative rounded-3xl overflow-hidden mb-4 md:aspect-[4/3] aspect-[16/9]">
+                <div className="relative mb-4 aspect-[4/3] overflow-hidden rounded-[1.6rem] shadow-[0_12px_35px_rgba(12,48,65,.10)]">
                   <img src={item.image} alt={item.title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
                 </div>
                 <div>
                   <p className="text-xs text-gray-500 font-medium mb-1 line-clamp-1">📍 {item.location}</p>
-                  <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-2">{item.title}</h3>
+                  <h3 className="mb-2 text-xl text-gray-900 dark:text-white">{item.title}</h3>
                   <div className="flex items-center text-sm text-gray-600 dark:text-gray-400 mb-3 gap-3 font-medium">
                     <span className="flex items-center gap-1"><Star className="w-4 h-4 text-yellow-400 fill-current" /> {item.rating} ({item.reviews} ulasan)</span>
                     <span className="flex items-center gap-1">⌚ {item.days}</span>
@@ -147,7 +146,7 @@ export const GatewayToAdventure = () => {
                       <button className="text-gray-400 hover:text-red-500 transition-colors bg-gray-100 dark:bg-gray-800 p-2 rounded-full">
                         <Heart className="w-5 h-5" />
                       </button>
-                      <a href={`/paket-wisata/${item.id}`} className="bg-[#F6D000] hover:bg-[#E5C100] text-gray-900 font-bold px-4 py-2 rounded-full text-sm transition-transform hover:scale-105 active:scale-95 shadow-sm">
+                      <a href={`/paket-wisata/${item.id}`} className="rounded-full bg-[#b8f1ec] px-4 py-2 text-sm font-semibold text-[#103d57] shadow-sm transition-transform hover:scale-105 hover:bg-[#9de4df] active:scale-95">
                         Lihat Detail
                       </a>
                     </div>
@@ -163,7 +162,7 @@ export const GatewayToAdventure = () => {
         <div className="flex justify-center mt-8">
           <button
             onClick={() => setShowAll(!showAll)}
-            className="bg-yellow-400 hover:bg-yellow-500 text-gray-900 px-8 py-3 rounded-full font-bold transition-all shadow-sm inline-flex items-center gap-2 hover:scale-105 active:scale-95"
+            className="inline-flex items-center gap-2 rounded-full bg-[#103d57] px-8 py-3 font-semibold text-white shadow-sm transition-all hover:scale-105 hover:bg-[#1b5c79] active:scale-95"
           >
             {showAll ? "Lebih Sedikit" : "Lihat Lebih Banyak"}
             <motion.svg

@@ -18,7 +18,7 @@ export const AboutUs = () => {
   ];
 
   return (
-    <section id="about" className="pt-94 pb-12 lg:pt-52 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 overflow-hidden bg-white dark:bg-gray-900 scroll-mt-24">
+    <section id="about" className="mx-auto max-w-7xl overflow-hidden bg-white px-4 pb-12 pt-16 dark:bg-gray-900 sm:px-6 lg:px-8 lg:pt-20 scroll-mt-24">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
 
         {/* Left Side: Modern Image Collage */}

@@ -1,20 +1,22 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Poppins, Viga } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const poppins = Poppins({
+  variable: "--font-poppins",
+  weight: ["400", "500", "600", "700"],
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const viga = Viga({
+  variable: "--font-viga",
+  weight: "400",
   subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
-  title: "TravelGo - Buka Pintu Menuju Pertualangan Magis",
-  description: "TravelGo adalah agensi perjalanan top yang menghadirkan pengalaman liburan eksklusif di berbagai destinasi secara nyata dengan panduan aman penuh profesionalitas.",
+  title: "TravelGo — Jelajahi Dunia, Temukan Ceritamu",
+  description: "Temukan paket perjalanan pilihan dan pengalaman liburan tak terlupakan bersama TravelGo.",
 };
 
 export default function RootLayout({
@@ -25,7 +27,7 @@ export default function RootLayout({
   return (
     <html
       lang="id"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${poppins.variable} ${viga.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
