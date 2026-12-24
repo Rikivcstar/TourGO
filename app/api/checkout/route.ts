@@ -104,7 +104,9 @@ export async function POST(request: Request) {
     });
   } catch (error: unknown) {
     console.error('Error creating checkout:', error);
-    const message = error instanceof Error ? error.message : 'Unknown error';
-    return NextResponse.json({ error: 'Failed to process checkout', detail: message }, { status: 500 });
+    return NextResponse.json({
+      error: 'Failed to process checkout',
+      detail: 'Pemesanan belum dapat diproses. Silakan coba beberapa saat lagi.',
+    }, { status: 500 });
   }
 }
